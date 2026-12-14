@@ -14,6 +14,8 @@ html, body, [class*="css"] {
     font-size: 14px;
     color: #1F1A14;
 }
+
+
 footer { visibility: hidden; }
 
 /* ── App Shell & Header (generous top padding so nothing is clipped) ─────── */
